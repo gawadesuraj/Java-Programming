@@ -9,5 +9,15 @@ public class Conditionals {
         else{
             System.out.println("a is smaller");
         }
+         String signals = "Red";
+
+        if(signals.equals("Green")){
+            System.out.println("Return false");
+        }
+        else if(signals.equals("Red")){
+            System.out.println("Return true");
+        }
     }
+
+   
 }
