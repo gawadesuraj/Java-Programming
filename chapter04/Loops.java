@@ -1,4 +1,4 @@
-package chapter4;
+package chapter04;
 
 public class Loops {
     public static void main(String[] args) {
