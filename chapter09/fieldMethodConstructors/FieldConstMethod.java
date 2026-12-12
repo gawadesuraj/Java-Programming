@@ -10,6 +10,10 @@ public class FieldConstMethod{
         s1.marks = 100;
         // s1.id = 101; not able to do it
         System.out.println(Student.count);
+
+        ClassRoom c1 = new ClassRoom(01, "Dsa");
+        c1.display();
+
     }
 
     
@@ -24,6 +28,21 @@ class Student{
     final int id  = 101 ; // only ones initialization
 
     void study(){
-        System.out.println("")
+        System.out.println("final Id :" + id);
+    }
+}
+
+class ClassRoom{
+    int no;
+    String name;
+
+    ClassRoom(int no, String name){
+        this.no = no;
+        this.name = name;
+    }
+
+    void display(){
+        System.out.println("Classroom No : " + this.no);
+        System.out.println("Classroom name : " + this.name);
     }
 }
