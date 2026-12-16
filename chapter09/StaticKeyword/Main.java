@@ -28,6 +28,11 @@ class Student{
         System.out.println("Student Collage name : " + Collage);
         System.out.println("Student Name : " + name);
     }
+
+    static void collageName(){
+        System.out.println("Student Collage name is common for all student :" + Collage);
+        // System.out.println("Student Name : " + name); this is not possible in static method
+    }
     
 }
 
