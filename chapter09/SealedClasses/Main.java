@@ -44,7 +44,7 @@ non-sealed class WalletPayment implements Payment {
 //     }
 // }
 
-// // Re-opened branch: any class anywhere can now extend WalletPayment
+//  Re-opened branch: any class anywhere can now extend WalletPayment
 // non-sealed class WalletPayment implements Payment {
 //     public void pay(double amount) {
 //         System.out.println("Paid " + amount + " via Wallet");
