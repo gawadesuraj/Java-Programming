@@ -37,7 +37,7 @@ non-sealed class WalletPayment implements Payment {
 //     void pay(double amount);
 // }
 
-// // Closed branch: nobody can extend UpiPayment
+// Closed branch: nobody can extend UpiPayment
 // final class UpiPayment implements Payment {
 //     public void pay(double amount) {
 //         System.out.println("Paid " + amount + " via UPI");
