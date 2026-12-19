@@ -6,9 +6,9 @@ public class Main {
         UpiPayment upi = new UpiPayment();
         upi.pay(20000.00);
         
-        WalletPayment wpay = new WalletPayment();
-        wpay.pay(2000.00);
-        
+        // WalletPayment wpay = new WalletPayment();
+        // wpay.pay(2000.00);
+
 
         
         
