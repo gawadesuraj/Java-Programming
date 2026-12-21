@@ -15,7 +15,7 @@ public class Main {
             }
             System.out.println(num[j]);
             if(j > num.length){
-                throw new ArithmaticException("enter valid index");
+                throw new ArithmaticException("enter valid index and check again by entering valid index");
             }
         }
         catch (Exception e) {
