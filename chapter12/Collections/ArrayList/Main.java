@@ -17,6 +17,17 @@ public class Main {
         list.size();
         
         list.set(2, 555); //replace index two element by 555
+
+        list.remove(2); //remove index elements from the index 2 and shift all element front
+
+        // ArrayList<Integer> list2 = new ArrayList<>();
+
+        // list.addAll(list2)
+
+        list.contains(12); // check in list there exist 12 return true / false
+
+
+        list.clear();
     }
     
 }
