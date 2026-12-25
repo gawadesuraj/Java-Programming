@@ -1,5 +1,6 @@
 package chapter12.Collections.ArrayList;
 import java.util.ArrayList;
+import java.util.Comparator;
 public class Main {
     public static void main(String[] args) {
         ArrayList <Integer> list = new ArrayList<>();
@@ -26,6 +27,12 @@ public class Main {
 
         list.contains(12); // check in list there exist 12 return true / false
 
+        list.get(10); //give elements at index 10
+
+        list.indexOf(50); //return an index of first occurance
+
+        list.sort(null);
+        list.sort(Comparator.reverseOrder());
 
         list.clear();
     }
