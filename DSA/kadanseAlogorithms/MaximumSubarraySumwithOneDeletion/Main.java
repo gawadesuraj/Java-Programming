@@ -1,4 +1,4 @@
-package DSA.kadanseAlogorithms;
+package DSA.kadanseAlogorithms.MaximumSubarraySumwithOneDeletion;
 
 public class Main {
 
